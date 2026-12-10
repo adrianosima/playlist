@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mix de Musicas</title>
+    <link rel="stylesheet" href="../assets/css/headers.css">
+    <link rel="stylesheet" href="../assets/css/mix.css">
+</head>
+
+<body>
+    <header class="herder-nav1">
+        <div>
+            <p>MusicVibe</p>
+        </div>
+    </header>
+
+
+    <a href="../index.html" class="btn-home">
+        <p>Home</p>
+    </a>
+    <main class="mix-main">
+        <section class="mix-player" aria-label="Leitor do mix">
+            <img id="mix-cover" src="../assets/img/FB_IMG_17611899909778400.jpg" alt="Capa da musica">
+            <div class="mix-player-info">
+                <h2 id="mix-title">Carregando mix...</h2>
+                <p id="mix-artist"></p>
+                <audio id="mix-audio" controls></audio>
+                <div class="mix-volume-control">
+                    <button id="mix-volume-down" type="button" aria-label="Diminuir volume" title="Diminuir volume">-</button>
+                    <input id="mix-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume">
+                    <button id="mix-volume-up" type="button" aria-label="Aumentar volume" title="Aumentar volume">+</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="mix-controls">
+            <button id="mix-random" type="button">?</button>
+            <button id="mix-previous" type="button">&lt;</button>
+            <button id="mix-next" type="button">&gt;</button>
+        </section>
+
+        <section class="mix-list-section">
+            <h2>Playlist</h2>
+            <div id="mix-list" class="mix-list">
+                <p>Carregando musicas...</p>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="../assets/js/mix.js"></script>
+</body>
+
+</html>
